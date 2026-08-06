@@ -1,0 +1,148 @@
+/* Google Font (Optional) */
+/* @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap'); */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    /* font-family:'Poppins',sans-serif; */
+}
+
+body{
+    /* background:#70a3f5; */
+    background:rgb(255, 225, 225);
+
+}
+
+.container{
+    width:95%;
+    max-width:1300px;
+    margin:40px auto;
+    background:#4cff87;
+    padding:35px;
+    border-radius:18px;
+    box-shadow:
+        0 8px 25px rgba(0,0,0,.08),
+        0 2px 8px rgba(0,0,0,.05);
+    transition:.3s ease;
+}
+
+.container:hover{
+    transform:translateY(-2px);
+}
+
+.container h1{
+    text-align:center;
+    color:#1e3a8a;
+    font-size:34px;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.container p{
+    text-align:center;
+    color:#6b7280;
+    font-size:17px;
+    margin-bottom:30px;
+}
+
+.section{
+    margin-top:30px;
+}
+
+.card{
+    background:#93ffff;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.flex{
+    display:flex;
+    gap:20px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+button{
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-2px);
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:12px 15px;
+    border:1px solid #d1d5db;
+    border-radius:10px;
+    outline:none;
+    font-size:16px;
+    transition:.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    border-color:#2563eb;
+    box-shadow:0 0 10px rgba(37,99,235,.2);
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:25px;
+    overflow:hidden;
+    border-radius:12px;
+}
+
+table thead{
+    background:#2563eb;
+    color:#fff;
+}
+
+table th,
+table td{
+    padding:15px;
+    text-align:left;
+    border-bottom:1px solid #e5e7eb;
+}
+
+table tbody tr{
+    transition:.3s;
+}
+
+table tbody tr:hover{
+    background:#a1b0f0;
+}
+
+@media(max-width:768px){
+
+.container{
+    width:95%;
+    padding:20px;
+}
+
+.container h1{
+    font-size:26px;
+}
+
+table{
+    display:block;
+    overflow-x:auto;
+    white-space:nowrap;
+}
+
+.flex{
+    flex-direction:column;
+}
+
+}
